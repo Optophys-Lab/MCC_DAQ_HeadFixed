@@ -18,6 +18,7 @@ This project is based on Artur's MCC_DAQ repo (https://github.com/Optophys-Lab/M
 
 ### 2. Create the Python environment
 ```cmd
+cd <your path>\MCC_DAQ_HeadFixed
 conda create -n mcc_daq python=3.11 -y
 conda activate mcc_daq
 pip install -r requirements.txt
